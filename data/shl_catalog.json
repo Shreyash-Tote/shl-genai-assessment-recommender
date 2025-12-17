@@ -1,0 +1,18 @@
+[
+  {
+    "id": "shl_java_01",
+    "name": "Java Programming Test",
+    "test_type": "Knowledge",
+    "skills": ["Java", "OOP", "Data Structures"],
+    "description": "Assesses Java programming fundamentals and problem-solving ability.",
+    "roles": ["Software Engineer", "Backend Developer"]
+  },
+  {
+    "id": "shl_python_01",
+    "name": "Python Programming Test",
+    "test_type": "Knowledge",
+    "skills": ["Python", "Logic", "Problem Solving"],
+    "description": "Evaluates Python scripting, logic, and basic programming skills.",
+    "roles": ["Data Analyst", "ML Engineer"]
+  }
+]
